@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">D17Insight</title>
+  <desc id="desc">D17Insight: multi-agent business analytics with metadata RAG, semantic modeling, validated SQL, and evidence-linked reports. Swiss Grid-inspired layout; see TEMPLATE_SOURCE.md for attribution.</desc>
+  <defs>
+    <pattern id="columns" x="72" y="0" width="88" height="420" patternUnits="userSpaceOnUse">
+      <rect width="76" height="420" fill="#e6edf5" opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="420" fill="#111c2b"/>
+  <rect x="72" width="1056" height="420" fill="url(#columns)"/>
+  <g stroke="#e6edf5" opacity="0.085">
+    <line x1="72" y1="72" x2="1128" y2="72"/>
+    <line x1="72" y1="156" x2="1128" y2="156"/>
+    <line x1="72" y1="240" x2="1128" y2="240"/>
+    <line x1="72" y1="324" x2="1128" y2="324"/>
+  </g>
+  <rect x="72" y="42" width="1056" height="6" fill="#e6edf5"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, Microsoft YaHei, Noto Sans CJK SC, system-ui, sans-serif">
+    <text x="72" y="69" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="2" fill="#a0b3c7">BUSINESS ANALYTICS / MULTI-AGENT</text>
+    <text x="72" y="230" font-size="112" font-weight="700" letter-spacing="-3" fill="#e6edf5">D17</text>
+    <text x="278" y="230" font-size="112" font-weight="700" letter-spacing="-3" fill="#8fbcff">Insight</text>
+    <text x="864" y="108" font-size="18" font-weight="500" fill="#e6edf5">Business questions.</text>
+    <text x="864" y="135" font-size="18" font-weight="500" fill="#e6edf5">Traceable analysis.</text>
+    <text x="864" y="162" font-size="18" font-weight="500" fill="#e6edf5">Evidence-linked reports.</text>
+    <rect x="864" y="184" width="44" height="4" fill="#8fbcff"/>
+    <text x="72" y="307" font-size="19" font-weight="700" fill="#e6edf5">Orchestration</text>
+    <text x="72" y="334" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#a0b3c7">LangGraph / supervisor</text>
+    <text x="336" y="307" font-size="19" font-weight="700" fill="#e6edf5">Metadata RAG</text>
+    <text x="336" y="334" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#a0b3c7">BM25 / fusion / reranking</text>
+    <text x="600" y="307" font-size="19" font-weight="700" fill="#e6edf5">Text-to-SQL</text>
+    <text x="600" y="334" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#a0b3c7">Semantic layer / LoRA SFT</text>
+    <text x="864" y="307" font-size="19" font-weight="700" fill="#e6edf5">Execution</text>
+    <text x="864" y="334" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#a0b3c7">MCP / checks / checkpoints</text>
+    <rect x="72" y="366" width="1056" height="1.5" fill="#e6edf5"/>
+    <text x="72" y="393" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="1.8" fill="#a0b3c7">PYTHON / LANGGRAPH / POSTGRESQL / MCP</text>
+  </g>
+</svg>
