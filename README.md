@@ -37,7 +37,7 @@
 
 **集成在 VS Code 侧边栏的 AI 对话助手。** 使用 TypeScript、React 与 Vite 构建 Webview，接入 DeepSeek 和豆包，支持模型切换、流式回复、Markdown 渲染、代码高亮与一键复制，让提问、阅读回答和复用代码都可以在编辑器内完成。
 
-[项目源码](https://github.com/shaoshiq7/VScode-AI-Assistant-Plugin) · [核心功能](https://github.com/shaoshiq7/VScode-AI-Assistant-Plugin/blob/main/docs/%E6%A0%B8%E5%BF%83%E5%8A%9F%E8%83%BD.md) · [运行截图](https://github.com/shaoshiq7/VScode-AI-Assistant-Plugin/blob/main/docs/%E8%BF%90%E8%A1%8C%E6%88%AA%E5%9B%BE.md) · [技术实现](https://github.com/shaoshiq7/VScode-AI-Assistant-Plugin/blob/main/docs/%E6%8A%80%E6%9C%AF%E5%AE%9E%E7%8E%B0.md)
+[项目源码](https://github.com/shaoshiq7/VScode-AI-Assistant-Plugin) · [核心功能](https://github.com/shaoshiq7/VScode-AI-Assistant-Plugin/blob/main/docs/%E6%A0%B8%E5%BF%83%E5%8A%9F%E8%83%BD.md) · [运行截图](https://github.com/shaoshiq7/VScode-AI-Assistant-Plugin/blob/main/docs/%E8%BF%90%E8%A1%8C%E6%88%AA%E5%9B%BE.md) · [技术实现](https://github.com/shaoshiq7/VScode-AI-Assistant-Plugin/blob/main/docs/%E6%8A%80%E6%9C%AF%E5%AE%9E%E7%8E%B0.md) · [安装与实现](https://github.com/shaoshiq7/VScode-AI-Assistant-Plugin/blob/main/Installation%20and%20usage/%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97.md)
 
 ### toolkit
 
